@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/MainTitle.unity
+    guid: 74f5d1dbfd0431546ad6285701eaf6af
+  - enabled: 1
+    path: Assets/Scenes/PongPlay.unity
+    guid: 0d9d5163e4f090b4d966e0b3b630b9cf
+  - enabled: 1
+    path: Assets/Scenes/PongPlay 1.unity
+    guid: 64254eaf6648992449530770e0025e8d
+  - enabled: 1
+    path: Assets/Scenes/PongPlay 2.unity
+    guid: 0e523430c750d0f4abfa7dd90189d135
+  - enabled: 1
+    path: Assets/Scenes/PongPlay 3.unity
+    guid: 1ffa4e04fbc788c4e9b74212cf118ad2
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
